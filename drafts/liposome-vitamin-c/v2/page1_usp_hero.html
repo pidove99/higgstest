@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="tokens.css">
+<style>
+/* 00 USP 배너 */
+.usp{background:var(--surface);padding:100px 0 90px}
+.usp .inner{display:flex;align-items:center;justify-content:space-between}
+.usp .copy{width:520px}
+.badge{display:inline-block;background:var(--lime-400);border-radius:999px;padding:10px 40px 14px;font-size:56px;line-height:1.2;font-weight:800}
+.badge sup{font-size:.55em;vertical-align:.7em;margin-left:2px}
+.usp .desc{margin-top:var(--item-gap)}
+.usp .desc b{font-weight:800}
+.usp .caption{margin-top:var(--item-gap)}
+.usp .stick{width:380px;height:380px;object-fit:cover;mix-blend-mode:multiply;filter:brightness(1.04) contrast(1.02)}
+
+/* 01 히어로 */
+.hero{background:linear-gradient(180deg,var(--hero-yellow) 0%,var(--hero-yellow-light) 100%)}
+.hero .visual{position:relative;width:1000px;height:1250px}
+.hero .visual img{width:1000px;height:1250px;object-fit:cover}
+.hero .visual::after{content:"";position:absolute;left:0;right:0;bottom:0;height:220px;
+  background:linear-gradient(180deg,rgba(245,195,0,0) 0%,var(--hero-yellow-light) 100%)}
+.hero .title{position:absolute;top:var(--section-y);left:0;right:0;text-align:center}
+.logo{font-size:30px;font-weight:800;letter-spacing:-0.01em}
+.logo sup{font-size:.6em;vertical-align:.75em}
+.brand{margin-top:var(--group-gap)}
+.hero .sub{margin-top:-60px;position:relative;z-index:1;padding:0 var(--page-x) 100px}
+.hero .sub b{font-weight:700}
+.tags{background:var(--hashtag-bar);height:96px;display:flex;align-items:center;justify-content:center;gap:48px;font-size:26px;font-weight:700}
+</style></head>
+<body>
+
+<section class="usp">
+  <div class="inner">
+    <div class="copy">
+      <div class="badge">국내 유일<sup>*</sup></div>
+      <p class="desc h2"><b>리포좀 비타민C</b><br>1000mg 젤리스틱</p>
+      <p class="caption">*국내 유통 리포좀 비타민C 중 1,000mg 젤리스틱 제형 기준<br>(2026년 11월 자사 시장 조사)</p>
+    </div>
+    <img class="stick" src="assets/usp_stick.png" alt="">
+  </div>
+</section>
+
+<section class="hero">
+  <div class="visual">
+    <img src="assets/hero_visual.png" alt="">
+    <div class="title">
+      <div class="logo">MC<sup>2</sup>Labs</div>
+      <div class="brand display-light">성분과학</div>
+      <div><span class="display-bold">리포좀 비타민C</span> <span class="display-light" style="margin-left:.18em">1000</span></div>
+    </div>
+  </div>
+  <p class="sub body-lg center">하루 한 포, <b>오렌지맛 젤리</b>로<br>간편하게 채우는 <b>고함량 비타민C</b></p>
+  <div class="tags"><span>#성분과학</span><span>#고함량비타민C</span><span>#리포좀기술</span></div>
+</section>
+
+</body></html>

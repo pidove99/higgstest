@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="tokens.css">
+<style>
+.cp{background:var(--orange-500);padding-top:var(--section-y)}
+.cp .eyebrow{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:6px 22px}
+.cp .title{margin-top:var(--item-gap);font-size:72px;line-height:1.1;font-weight:800;letter-spacing:-0.01em}
+.cp .title span{font-weight:100}
+.list{margin-top:var(--block-gap);list-style:none}
+.list li{display:flex;align-items:center;gap:36px;padding:26px 0;border-top:1px solid rgba(255,255,255,.4)}
+.list li:last-child{border-bottom:1px solid rgba(255,255,255,.4)}
+.ic{flex:0 0 104px;height:104px;border-radius:50%;background:var(--orange-300);display:flex;align-items:center;justify-content:center}
+.ic svg{width:60px;height:60px}
+.list .num{font-size:20px;font-weight:600;width:28px;color:var(--ink)}
+.list p{font-size:32px;line-height:1.4;font-weight:400}
+.list p b{font-weight:800}
+.photo{margin-top:var(--group-gap)}
+.photo img{width:1000px;height:600px;object-fit:cover;object-position:center 55%}
+</style></head>
+<body>
+<section class="cp">
+  <div class="inner center">
+    <div class="eyebrow label">성분과학 리포좀 비타민C 1000</div>
+    <h2 class="title">CHECK <span>POINT</span></h2>
+  </div>
+  <ul class="list inner" style="margin-left:var(--page-x);margin-right:var(--page-x);padding:0">
+    <li><div class="ic"><svg viewBox="0 0 64 64" fill="#fff"><path d="M24 6h16v4h-3v14l15 26c2 4-1 8-5 8H17c-4 0-7-4-5-8l15-26V10h-3z"/><circle cx="27" cy="44" r="3" fill="#FFBC6F"/><circle cx="37" cy="48" r="2.4" fill="#FFBC6F"/></svg></div>
+      <p><b>성분과학</b>으로 설계한 비타민C</p></li>
+    <li><div class="ic"><svg viewBox="0 0 64 64"><clipPath id="f"><rect x="8" y="16" width="48" height="32" rx="3"/></clipPath><g clip-path="url(#f)"><rect x="8" y="16" width="48" height="32" fill="#fff"/><path d="M8 16l48 32M56 16L8 48" stroke="#FFBC6F" stroke-width="3"/><path d="M32 16v32M8 32h48" stroke="#fff" stroke-width="10"/><path d="M32 16v32M8 32h48" stroke="#FFBC6F" stroke-width="5"/></g></svg></div>
+      <p><b>영국산</b> 프리미엄 비타민C 원료</p></li>
+    <li><div class="ic"><svg viewBox="0 0 64 64" fill="#fff"><g id="r"></g></svg></div>
+      <p><b>리포좀 기술</b>을 적용한 설계</p></li>
+    <li><div class="ic"><svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-linecap="round"><path d="M10 44a22 22 0 1 1 44 0" stroke-width="7"/><path d="M32 44l12-14" stroke-width="5"/><circle cx="32" cy="44" r="5" fill="#fff" stroke="none"/></svg></div>
+      <p>한 포에 담은 <b>비타민C 1,000mg</b></p></li>
+    <li><div class="ic"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="#fff"/><circle cx="32" cy="32" r="20" fill="#FFBC6F"/><g stroke="#fff" stroke-width="3"><path d="M32 12v40M12 32h40M18 18l28 28M46 18L18 46"/></g><circle cx="32" cy="32" r="4" fill="#fff"/></svg></div>
+      <p>상큼하게 즐기는 <b>오렌지맛</b></p></li>
+    <li><div class="ic"><svg viewBox="0 0 64 64"><path d="M22 6h20l-1 4H23z" fill="#fff"/><rect x="21" y="11" width="22" height="47" rx="2" fill="#fff"/><path d="M21 15h22M21 54h22" stroke="#FFBC6F" stroke-width="2" stroke-dasharray="2 2"/></svg></div>
+      <p>언제 어디서나 간편한 <b>젤리스틱</b></p></li>
+  </ul>
+  <div class="photo"><img src="assets/checkpoint_flatlay_matched.png" alt=""></div>
+</section>
+<script>
+// liposome glyph: bilayer of dots with tails
+const g=document.getElementById('r');let s='';
+for(let i=0;i<14;i++){const a=i/14*Math.PI*2,c=Math.cos(a),n=Math.sin(a);
+ const ox=32+c*24,oy=32+n*24,ix=32+c*13,iy=32+n*13;
+ s+=`<circle cx="${ox}" cy="${oy}" r="4"/><circle cx="${ix}" cy="${iy}" r="3"/><path d="M${32+c*20} ${32+n*20}L${32+c*16} ${32+n*16}" stroke="#fff" stroke-width="2"/>`;}
+g.innerHTML=s;
+</script>
+</body></html>
